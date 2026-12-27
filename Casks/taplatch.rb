@@ -2,8 +2,7 @@ cask "taplatch" do
   version "1.0.0"
   sha256 "4d0fd07b75a3bce168883a25b766daa58f2c6d6a1650857e35795587a035dee8"
 
-  url "https://github.com/zjuhjz/taplatch/releases/download/v#{version}/Taplatch-#{version}-macos.dmg",
-      verified: "github.com/zjuhjz/taplatch/"
+  url "https://github.com/zjuhjz/taplatch/releases/download/v#{version}/Taplatch-#{version}-macos.dmg"
   name "Taplatch"
   desc "Live status monitor and official remote approvals for AI coding agents"
   homepage "https://taplatch.com/"
