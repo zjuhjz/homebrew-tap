@@ -1,6 +1,6 @@
 cask "taplatch" do
   version "1.0.0"
-  sha256 "3a80de6f83dc58548f613cbfd6d4452342004b4ccb38c86676c9c29ff49ce7d7"
+  sha256 "630d702908692e3dd1a3e6affd7af4190693b57a122327639c570d4f45a79513"
 
   url "https://github.com/zjuhjz/taplatch/releases/download/v#{version}/Taplatch-#{version}-macos.dmg"
   name "Taplatch"
